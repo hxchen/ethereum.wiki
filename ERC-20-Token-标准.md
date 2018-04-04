@@ -80,9 +80,9 @@ https://github.com/OpenZeppelin/zeppelin-solidity/blob/master/contracts/token/ER
 
 https://github.com/ConsenSys/Tokens/blob/master/contracts/eip20/EIP20.sol
 
-实现再次调用 `approve`前，设置0操作的实现：
+一个再次调用 `approve`前，设置0操作的实现：
 
-`https://github.com/Giveth/minime/blob/master/contracts/MiniMeToken.sol`
+https://github.com/Giveth/minime/blob/master/contracts/MiniMeToken.sol
 
 
 
