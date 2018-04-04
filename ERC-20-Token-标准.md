@@ -38,12 +38,12 @@
 `function balanceOf(address _owner) view returns (uint256 balance)`
 
 ### transfer
-将 `_value` 数量的代币转账到账户 `_to`,并且必须调用 `Transfer` 事件。如果 `_from` 账户余额不够使用的话，该函数 应该抛出 `throw` 。
+将 `_value` 数量的代币（从外面账户）转到账户 `_to`,并且必须调用 `Transfer` 事件。如果 `_from` 账户余额不够使用的话，该函数 应该抛出 `throw` 。
 
 `function transfer(address _to, uint256 _value) returns (bool success)`
 
 ### transferFrom
-将 `_value` 数量的代币从 `_from` 账户转账到 `_to`账户，并且必须调用 `Transfer` 事件。
+实现代币用户之间的交易，将 `_value` 数量的代币从 `_from` 账户转账到 `_to`账户，并且必须调用 `Transfer` 事件。
 transferFrom 方法用于退出工作流程，允许合约代表你来转账。例如，这可以允许合约代替你来交易或者收取子货币的费用。该函数应该抛出 `throw`，除非 `_from` 账户通过某些机制授权消息的发送者。
 注意：交易数量为 0 的转账须当做正常交易，并且应该调用 `Transfer`事件
 
@@ -56,7 +56,7 @@ transferFrom 方法用于退出工作流程，允许合约代表你来转账。�
 `function approve(address _spender, uint256 _value) returns (bool success)`
 
 ### allowance
-返回发送者_spender还剩下可从_owner取走的额度。
+返回发送者`_spender`还剩下可从`_owner`取走的额度。
 
 `function allowance(address _owner, address _spender) view returns (uint256 remaining)`
 
